@@ -1,6 +1,7 @@
 # CS5720-home-Assignment-5
 Student Name: [Navjot kaur]
 Student ID: [700774749]
+
 1). GPT (Generative Pre-Trained Transformer)
 
 (a) What is the primary purpose of the GPT model, and how does it generate text?
