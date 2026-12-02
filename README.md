@@ -1,7 +1,7 @@
 # CS5720-home-Assignment-5
 Student Name: [Navjot kaur]
 Student ID: [700774749]
-1. GPT (Generative Pre-Trained Transformer)
+1). GPT (Generative Pre-Trained Transformer)
 
 (a) What is the primary purpose of the GPT model, and how does it generate text?
 
@@ -11,6 +11,7 @@ GPT is a generative language model designed to produce human-like text. It gener
 
 Pretraining: GPT is trained on large amounts of unlabeled text to learn grammar, facts, language structure, and contextual relationships.
 Fine-tuning: The pretrained model is further trained on a specific dataset or task, allowing it to specialize in applications such as question answering, summarization, or sentiment analysis.
+
 2) . BERT (Bidirectional Encoder Representations from Transformers)
 
 (a) What is the primary purpose of the BERT model, and how is it different from GPT?
@@ -42,6 +43,7 @@ Transfer learning is the process of reusing knowledge learned from one task or d
 
 Negative Transfer: Performance may decrease if the source and target tasks are too different.
 Domain Shift: Differences between the source and target data distributions may reduce effectiveness.
+
 5). Self-Supervised Learning and Autoencoders
 
 (a) What is self-supervised learning, and how does it differ from supervised learning?
@@ -52,6 +54,7 @@ Self-supervised learning creates labels automatically from the data itself and l
 
 Encoder: Compresses the input into a lower-dimensional latent representation.
 Decoder: Reconstructs the original input from the latent representation.
+
 6). Generative Adversarial Networks (GANs)
 
 (a) What are the two main components of a GAN, and what does each component do?
