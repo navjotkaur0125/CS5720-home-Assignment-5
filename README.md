@@ -14,7 +14,7 @@ GPT is a generative language model designed to produce human-like text. It gener
 Pretraining: GPT is trained on large amounts of unlabeled text to learn grammar, facts, language structure, and contextual relationships.
 Fine-tuning: The pretrained model is further trained on a specific dataset or task, allowing it to specialize in applications such as question answering, summarization, or sentiment analysis.
 
-2) . BERT (Bidirectional Encoder Representations from Transformers)
+2).  BERT (Bidirectional Encoder Representations from Transformers)
 
 (a) What is the primary purpose of the BERT model, and how is it different from GPT?
 
